@@ -43,9 +43,9 @@ EOF
 echo "Actualizando repositorios..."
 sudo apt-get update
 
-# 7. Instalar Flatpak y activar el backend de Flatpak en Discover (sin GNOME Software)
-echo "Instalando Flatpak y el soporte para Discover..."
-sudo apt-get install -y flatpak plasma-discover-backend-flatpak
+# 7. Instalar Flatpak, el backend de Flatpak en Discover (sin GNOME Software) y Controladores adicionales
+echo "Instalando Flatpak, soporte para Discover y Controladores adicionales..."
+sudo apt-get install -y flatpak plasma-discover-backend-flatpak ubuntu-drivers-common software-properties-qt
 
 # 8. Agregar el repositorio de Flathub
 echo "Añadiendo el repositorio de Flathub..."

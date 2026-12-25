@@ -43,9 +43,9 @@ EOF
 echo "Actualizando repositorios..."
 sudo apt-get update
 
-# 7. Instalar GNOME Software, Flatpak y el plugin de integración
-echo "Instalando GNOME Software y soporte para Flatpak..."
-sudo apt-get install -y gnome-software flatpak gnome-software-plugin-flatpak
+# 7. Instalar GNOME Software, Flatpak, el plugin de integración y Controladores adicionales
+echo "Instalando GNOME Software, soporte para Flatpak y Controladores adicionales..."
+sudo apt-get install -y gnome-software flatpak gnome-software-plugin-flatpak ubuntu-drivers-common software-properties-gtk
 
 # 8. Agregar el repositorio de Flathub
 echo "Añadiendo el repositorio de Flathub..."

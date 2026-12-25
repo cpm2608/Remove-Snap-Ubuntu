@@ -34,9 +34,9 @@ bash <(curl -fsSL https://raw.githubusercontent.com/cpm2608/Remove-Snap-Ubuntu/m
 4. Borran los directorios residuales (`/var/cache/snapd/`, `~/snap`, `/snap`, `/var/snap`, `/var/lib/snapd`).
 5. Bloquean futuras instalaciones de `snapd` en `/etc/apt/preferences.d/nosnap.pref` (`Pin-Priority: -10`).
 6. Actualizan los repositorios (`apt-get update`).
-7. Configuran Flatpak y Flathub:
-   - **Ubuntu:** `gnome-software flatpak gnome-software-plugin-flatpak` + Flathub.
-   - **Kubuntu:** `flatpak plasma-discover-backend-flatpak` + Flathub (sin GNOME Software).
+7. Configuran Flatpak, Flathub y la app `.deb` de **Controladores adicionales** (NVIDIA, Wi-Fi, etc.):
+   - **Ubuntu:** `gnome-software flatpak gnome-software-plugin-flatpak ubuntu-drivers-common software-properties-gtk` + Flathub.
+   - **Kubuntu:** `flatpak plasma-discover-backend-flatpak ubuntu-drivers-common software-properties-qt` + Flathub (sin GNOME Software).
 8. Muestran un menú interactivo para instalar opcionalmente **Brave**, **Google Chrome**, **Firefox** (vía PPA oficial de Mozilla) o saltar este paso.
 9. Preguntan si deseas reiniciar el equipo al finalizar.
 
